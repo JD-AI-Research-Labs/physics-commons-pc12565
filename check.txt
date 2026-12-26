@@ -1,0 +1,2 @@
+Rotor replays 500
+Capped profiles 84
