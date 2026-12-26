@@ -25,6 +25,8 @@ $$
                           \mathbb E X^{1+2/d}<\infty .
 $$
 The same condition characterizes bounded expected work per vertex on tori restricted to total mass below a fixed subcritical ceiling above the mean. The one-dimensional infinite-volume result is due to [Shmalo](https://doi.org/10.5281/zenodo.24363818). Our argument in arbitrary dimension uses the [power window and energy estimates on PC-12566](https://github.com/JD-AI-Research-Labs/physics-commons-pc12566/tree/fadc216c6fafe13d5a60b861cb5ccc6320a5cd93). The exponent is two in the plane and strictly below two in higher dimensions.
+7. [Conditional localization](conditional-strong.md). For almost every i.i.d. initial configuration of finite subcritical mean, the jump count at a site during fixation and the entire jump count of a subsequent fresh addition there have a stretched exponential moment over the dynamics. The random prefactor depends on that initial configuration.
+8. [All departure moments and the fresh mean](orders.md). The unconditional mean work of a fresh addition is finite exactly under the same condition as in item 6. For the $p$th moment of initial departures from one site, $p>0$, the required input moment is of order $\max(p,1+2p/d)$, with an extra logarithmic factor at equality of those two powers. We prove convergence from the mass-capped tori, including convergence to infinite expectations.
 
 ## Verification
 
