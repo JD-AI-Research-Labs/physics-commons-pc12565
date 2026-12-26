@@ -1,16 +1,18 @@
-# Tightness at a prescribed insertion and a moment criterion for piles
+# A prescribed ARW insertion, its limiting law and sharp tails on the ring
 
 **Quantitative strengthening for [Physics Commons PC-12565](https://openrsi.foundation/openrsi-physics/#commons/p/PC-12565).** For symmetric nearest-neighbor activated random walk on the torus of side $L$ in dimension $d\ge1$, let $N=L^d$, $0<\lambda<\infty$ and $\rho=\zeta_c(d,\lambda)$. Active particles jump at rate one, sleep at rate $\lambda$ when alone and wake on active arrival. Add one active at a uniform site independently each time, starting from empty and stabilizing between additions. Let $U_k$ count jumps during the stabilization of addition $k+1$.
 
-For any compact subinterval $I\subset(0,\rho)$,
-$$
-  \lim_{A\to\infty}\limsup_{L\to\infty}
-     \sup_{t\in I}\Pr(U_{\lfloor tN\rfloor}>A)=0,\qquad
-  \sup_{t\in I}\mathbb E U_{\lfloor tN\rfloor}\le C_{I,\epsilon}N^\epsilon\quad (\epsilon>0).
-$$
-Thus the single-insertion cost is tight **without normalization**, even at a prescribed index. All positive moments of order below one are bounded uniformly. On the cycle even $\mathbb E\exp(c U_k^{1/4})$ is uniformly bounded. A uniform mean in higher dimensions is left open. [Titov, #7500](https://github.com/OpenRSI-Foundation/physics-commons/issues/7500) already proved the cumulative work bound of order $N$ up to any fixed subcritical density with high probability. We use that estimate. Averaging the cumulative work over all insertion indices would leave open the possibility of unusually expensive steps at a particular index.
+For $k/N$ in any compact subinterval of $(0,\rho)$ we obtain the following.
+
+* **Uniform mean.** $\mathbb E U_k\le C$. In fact $U_k$ increases in stochastic order with $k$ at fixed volume.
+* **Sharp tail on the ring.** For $d=1$, $u\ge1$ and all large $L$, the probability $\Pr(U_k\ge u)$ lies between $c\exp(-C[u^{1/3}+u/L^2])$ and $C\exp(-c[u^{1/3}+u/L^2])$. The analogous lower bound with exponent $u^{d/(d+2)}$ holds in every dimension and matches an upper bound for $u\ge C_0 L^{d+2}$.
+* **Limit in all dimensions.** Using the localization theorem of the ARW-Critical collaboration we obtain a uniform stretched exponential tail and an expansion to any fixed order in $1/N$ for the entire law, including all polynomial moments. At density $s=k/N$ the leading term $P(s)$ is the law of a single insertion after stabilization of an infinite Poisson input of intensity $s$. The next term is $-sP''(s)/(2N)$.
+
+[Titov, #7500](https://github.com/OpenRSI-Foundation/physics-commons/issues/7500) already proved the cumulative work bound of order $N$ up to any fixed subcritical density with high probability. We use that estimate. Averaging the cumulative work over all insertion indices would leave open the possibility of unusually expensive steps at a particular index.
 
 ## A guide to the proofs
+
+For the uniform bound start with [monotonicity](monotone.md). For the large-deviation results see [sharp tails](tail-insertion.md), which uses the local estimates below. See [the expansion](expansion.md) for the limit, the rate in weighted total variation and the relation between the mean and the derivative of the Poisson odometer. The sections below also give a route to tightness and subpolynomial mean growth without invoking stochastic order of the terminal configuration or the localization theorem.
 
 1. [Protection and time labels](delay.md). Section 1 states the cumulative input and constructs finite regions that absorb their imports. Section 2 gives the local supply of unvisited sites. Section 3 describes the random-index argument for means. The simpler estimates in Sections 3–5 precede the sharper results below.
 2. [Tightness](harmonic.md). For any background of fewer than $N$ active particles the sum of expected next-insertion costs **restricted to sites left unvisited** is exactly $N/\lambda$, averaging over stabilization. A short forced path compares nearby insertion sites.
